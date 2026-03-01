@@ -1,0 +1,39 @@
+# Build artifacts
+2/target/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
+# Internal working files — pre-upgrade originals
+0/asyncos.rs
+0/lib.rs
+0/torque.rs
+
+# Internal assessment documents
+1/
+
+# Stale copies at crate root (canonical source is 2/src/)
+2/anchor.rs
+2/asyncos.rs
+2/eris.rs
+2/geom.rs
+2/integration_tests.rs
+2/io.rs
+2/lib.rs
+2/redshift.rs
+2/report.rs
+2/sonar.rs
+2/spinaltap.rs
+2/sys.rs
+2/torque.rs
+2/tripwire.rs
+2/cd
+
+# Internal tooling and reports
+meta/
+selfcheck_validation_report.docx
+
+# Session data
+.claude/
